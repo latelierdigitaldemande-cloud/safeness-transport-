@@ -1,0 +1,749 @@
+<html lang="fr" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safeness Transport | Chauffeur Privé Haut de Gamme à Paris</title>
+  <meta name="description" content="Service de chauffeur privé premium basé à Paris. Transferts aéroports, événements VIP, liaisons inter-villes en Europe.">
+  <meta property="og:title" content="Safeness Transport | Chauffeur Privé Paris">
+  <meta property="og:description" content="Transferts aéroports, événements VIP, liaisons européennes. Voyagez avec élégance dans notre flotte Mercedes premium.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://safenesstransport.com">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Safeness Transport","telephone":"+33782274920","email":"safeness.transport@yahoo.com","address":{"@type":"PostalAddress","addressLocality":"Paris","addressCountry":"FR"},"foundingDate":"2018","priceRange":"$$$"}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2, h3, h4, h5, h6, .font-montserrat { font-family: 'Montserrat', sans-serif; }
+    ::-webkit-scrollbar { display: none; }
+    * { -ms-overflow-style: none; scrollbar-width: none; }
+    #mobile-menu { max-height: 0; overflow: hidden; transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
+    #mobile-menu.open { max-height: 100vh; }
+    input[type="date"]::-webkit-calendar-picker-indicator,
+    input[type="datetime-local"]::-webkit-calendar-picker-indicator { opacity: 0.5; cursor: pointer; }
+    select { -webkit-appearance: none; -moz-appearance: none; appearance: none; }
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+    .reveal.active { opacity: 1; transform: translateY(0); }
+    .hide-scrollbar::-webkit-scrollbar { display: none; }
+    .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="text-zinc-700 antialiased selection:bg-zinc-200 selection:text-zinc-900 bg-zinc-50">
+
+<!-- BACKGROUND HERO -->
+<div class="fixed inset-0 w-full h-screen z-[-1] bg-zinc-900">
+  <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=2070&auto=format&fit=crop" alt="Mercedes Background" class="w-full h-full object-cover saturate-0 opacity-60">
+  <div class="absolute inset-0 bg-gradient-to-t from-zinc-900 via-transparent to-transparent"></div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="fixed w-full top-0 z-50 bg-white/80 backdrop-blur-xl border-b border-zinc-200/50 transition-all duration-300" id="navbar">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+      <a href="#" class="font-montserrat font-medium tracking-tighter text-xl text-zinc-900 uppercase">Safeness</a>
+      <div class="hidden md:flex items-center space-x-8">
+        <a href="#services" class="text-base font-medium text-zinc-500 hover:text-zinc-900 transition-colors" data-i18n="nav_services">Services</a>
+        <a href="#fleet" class="text-base font-medium text-zinc-500 hover:text-zinc-900 transition-colors" data-i18n="nav_fleet">Flotte</a>
+        <a href="#about" class="text-base font-medium text-zinc-500 hover:text-zinc-900 transition-colors" data-i18n="nav_about">À Propos</a>
+        <a href="#booking" class="text-base font-medium text-zinc-500 hover:text-zinc-900 transition-colors" data-i18n="nav_booking">Réservation</a>
+      </div>
+      <div class="flex items-center gap-4">
+        <button id="lang-toggle" class="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-zinc-100 hover:bg-zinc-200 text-sm font-medium text-zinc-700 transition-colors">
+          <iconify-icon icon="solar:global-linear"></iconify-icon>
+          <span id="current-lang">FR</span>
+        </button>
+        <a href="tel:+33782274920" class="hidden lg:flex items-center gap-2 px-5 py-2.5 rounded-full bg-zinc-900 text-white text-sm font-medium hover:bg-zinc-800 transition-colors">
+          <iconify-icon icon="solar:phone-linear"></iconify-icon>
+          +33 7 82 27 49 20
+        </a>
+        <button id="hamburger" class="md:hidden flex flex-col justify-center items-center w-10 h-10 rounded-full bg-zinc-100 hover:bg-zinc-200 transition-colors gap-1.5">
+          <span class="block w-4 h-0.5 bg-zinc-900 transition-transform duration-300" id="h-line1"></span>
+          <span class="block w-4 h-0.5 bg-zinc-900 transition-opacity duration-300" id="h-line2"></span>
+          <span class="block w-4 h-0.5 bg-zinc-900 transition-transform duration-300" id="h-line3"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div id="mobile-menu" class="md:hidden bg-white/95 backdrop-blur-xl border-t border-zinc-200/50">
+    <div class="px-6 py-8 space-y-4">
+      <a href="#services" class="block text-xl font-medium text-zinc-900" data-i18n="nav_services">Services</a>
+      <a href="#fleet" class="block text-xl font-medium text-zinc-900" data-i18n="nav_fleet">Flotte</a>
+      <a href="#about" class="block text-xl font-medium text-zinc-900" data-i18n="nav_about">À Propos</a>
+      <a href="#booking" class="block text-xl font-medium text-zinc-900" data-i18n="nav_booking">Réservation</a>
+      <div class="pt-6 mt-6 border-t border-zinc-200 flex justify-between items-center">
+        <a href="tel:+33782274920" class="text-base font-medium text-zinc-900 flex items-center gap-2">
+          <iconify-icon icon="solar:phone-linear"></iconify-icon>
+          +33 7 82 27 49 20
+        </a>
+        <button id="lang-toggle-mobile" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-zinc-100 text-sm font-medium text-zinc-700">
+          <iconify-icon icon="solar:global-linear"></iconify-icon>
+          <span id="current-lang-mobile">FR</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="relative h-screen flex items-center justify-center pt-20 px-6">
+  <div class="relative z-10 text-center max-w-4xl mx-auto w-full reveal">
+    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/20 bg-white/5 backdrop-blur-md mb-8">
+      <span class="w-1.5 h-1.5 rounded-full bg-zinc-300"></span>
+      <span class="text-sm font-medium text-white/90 tracking-tight" data-i18n="hero_badge">Transport privé d'exception</span>
+    </div>
+    <h1 class="font-montserrat font-medium text-5xl md:text-7xl lg:text-8xl tracking-tight text-white mb-6 uppercase">Safeness Transport</h1>
+    <p class="text-lg md:text-xl text-white/80 mb-10 max-w-2xl mx-auto font-light" data-i18n="hero_subtitle">L'art de se déplacer avec élégance. Chauffeurs privés de prestige pour vos trajets à Paris et à travers l'Europe.</p>
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="#booking" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-zinc-900 text-base font-medium hover:bg-zinc-100 transition-colors flex items-center justify-center gap-2" data-i18n="hero_cta_book">
+        Réserver un trajet <iconify-icon icon="solar:arrow-right-linear"></iconify-icon>
+      </a>
+      <a href="#services" class="w-full sm:w-auto px-8 py-4 rounded-full border border-white/30 text-white text-base font-medium hover:bg-white/10 backdrop-blur-sm transition-colors flex items-center justify-center gap-2" data-i18n="hero_cta_services">Découvrir nos services</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-24 md:py-32 bg-white relative z-20">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="text-center mb-20 reveal">
+      <h2 class="font-montserrat font-medium text-3xl md:text-4xl tracking-tight text-zinc-900 mb-4" data-i18n="services_title">Prestations sur-mesure</h2>
+      <p class="text-base text-zinc-500 max-w-2xl mx-auto" data-i18n="services_subtitle">Des solutions de mobilité conçues pour répondre à vos exigences de ponctualité, de confort et de discrétion.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+      <div class="p-8 rounded-3xl border border-zinc-200 bg-zinc-50/50 hover:bg-zinc-50 transition-colors reveal">
+        <div class="w-12 h-12 rounded-full bg-white border border-zinc-200 flex items-center justify-center mb-6 text-zinc-900 shadow-sm">
+          <iconify-icon icon="solar:route-linear" class="text-2xl"></iconify-icon>
+        </div>
+        <h3 class="font-montserrat font-medium text-2xl tracking-tight text-zinc-900 mb-3" data-i18n="service_1_title">Transferts Privatifs</h3>
+        <p class="text-base text-zinc-500 mb-8" data-i18n="service_1_desc">Liaisons fluides vers les aéroports et gares. Accueil personnalisé, suivi de votre vol en temps réel et prise en charge intégrale de vos bagages.</p>
+        <ul class="space-y-4">
+          <li class="flex items-start gap-3 text-base text-zinc-700"><iconify-icon icon="solar:check-circle-linear" class="text-xl text-zinc-400 shrink-0"></iconify-icon><span data-i18n="service_1_inc_1">Aéroports CDG, Orly, Le Bourget</span></li>
+          <li class="flex items-start gap-3 text-base text-zinc-700"><iconify-icon icon="solar:check-circle-linear" class="text-xl text-zinc-400 shrink-0"></iconify-icon><span data-i18n="service_1_inc_2">Accueil avec pancarte nominative</span></li>
+        </ul>
+      </div>
+      <div class="p-8 rounded-3xl border border-zinc-200 bg-zinc-50/50 hover:bg-zinc-50 transition-colors reveal" style="transition-delay:100ms">
+        <div class="w-12 h-12 rounded-full bg-white border border-zinc-200 flex items-center justify-center mb-6 text-zinc-900 shadow-sm">
+          <iconify-icon icon="solar:star-linear" class="text-2xl"></iconify-icon>
+        </div>
+        <h3 class="font-montserrat font-medium text-2xl tracking-tight text-zinc-900 mb-3" data-i18n="service_2_title">Mise à Disposition</h3>
+        <p class="text-base text-zinc-500 mb-8" data-i18n="service_2_desc">Un chauffeur dédié pour vos roadshows, événements d'entreprise, fashion weeks ou journées shopping. Flexibilité et confidentialité absolues.</p>
+        <ul class="space-y-4">
+          <li class="flex items-start gap-3 text-base text-zinc-700"><iconify-icon icon="solar:check-circle-linear" class="text-xl text-zinc-400 shrink-0"></iconify-icon><span data-i18n="service_2_inc_1">Service modulable à l'heure</span></li>
+          <li class="flex items-start gap-3 text-base text-zinc-700"><iconify-icon icon="solar:check-circle-linear" class="text-xl text-zinc-400 shrink-0"></iconify-icon><span data-i18n="service_2_inc_2">Chauffeurs formés protocole VIP</span></li>
+        </ul>
+      </div>
+      <div class="p-8 rounded-3xl border border-zinc-200 bg-zinc-50/50 hover:bg-zinc-50 transition-colors reveal" style="transition-delay:200ms">
+        <div class="w-12 h-12 rounded-full bg-white border border-zinc-200 flex items-center justify-center mb-6 text-zinc-900 shadow-sm">
+          <iconify-icon icon="solar:map-point-linear" class="text-2xl"></iconify-icon>
+        </div>
+        <h3 class="font-montserrat font-medium text-2xl tracking-tight text-zinc-900 mb-3" data-i18n="service_3_title">Longue Distance</h3>
+        <p class="text-base text-zinc-500 mb-8" data-i18n="service_3_desc">L'alternative première classe à l'avion ou au train. Voyagez entre les grandes villes européennes dans un confort absolu, de porte à porte.</p>
+        <ul class="space-y-4">
+          <li class="flex items-start gap-3 text-base text-zinc-700"><iconify-icon icon="solar:check-circle-linear" class="text-xl text-zinc-400 shrink-0"></iconify-icon><span data-i18n="service_3_inc_1">Genève, Londres, Bruxelles, Milan...</span></li>
+          <li class="flex items-start gap-3 text-base text-zinc-700"><iconify-icon icon="solar:check-circle-linear" class="text-xl text-zinc-400 shrink-0"></iconify-icon><span data-i18n="service_3_inc_2">Tarif fixe garanti à la réservation</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUALITÉS -->
+<section class="py-24 bg-zinc-50 border-t border-zinc-200 relative z-20">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+      <div class="reveal flex flex-col items-center">
+        <iconify-icon icon="solar:shield-check-linear" class="text-4xl text-zinc-900 mb-4"></iconify-icon>
+        <h3 class="font-montserrat font-medium text-xl tracking-tight text-zinc-900 mb-2" data-i18n="qual_1_title">Sécurité & Fiabilité</h3>
+        <p class="text-base text-zinc-500" data-i18n="qual_1_desc">Des professionnels certifiés, des véhicules rigoureusement entretenus. Votre tranquillité d'esprit est notre priorité.</p>
+      </div>
+      <div class="reveal flex flex-col items-center" style="transition-delay:100ms">
+        <iconify-icon icon="solar:clock-circle-linear" class="text-4xl text-zinc-900 mb-4"></iconify-icon>
+        <h3 class="font-montserrat font-medium text-xl tracking-tight text-zinc-900 mb-2" data-i18n="qual_2_title">Ponctualité Absolue</h3>
+        <p class="text-base text-zinc-500" data-i18n="qual_2_desc">Anticipation du trafic et suivi de vos itinéraires. Nous vous garantissons une arrivée toujours à l'heure.</p>
+      </div>
+      <div class="reveal flex flex-col items-center" style="transition-delay:200ms">
+        <iconify-icon icon="solar:cup-first-linear" class="text-4xl text-zinc-900 mb-4"></iconify-icon>
+        <h3 class="font-montserrat font-medium text-xl tracking-tight text-zinc-900 mb-2" data-i18n="qual_3_title">Standards d'Excellence</h3>
+        <p class="text-base text-zinc-500" data-i18n="qual_3_desc">Bouteilles d'eau, Wi-Fi, presse du jour et discrétion garantie. Chaque détail est pensé pour votre confort.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLEET -->
+<section id="fleet" class="py-24 md:py-32 bg-white relative z-20 border-t border-zinc-200">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 reveal">
+      <div class="max-w-2xl">
+        <h2 class="font-montserrat font-medium text-3xl md:text-4xl tracking-tight text-zinc-900 mb-4" data-i18n="fleet_title">Notre Flotte</h2>
+        <p class="text-base text-zinc-500" data-i18n="fleet_subtitle">Une sélection rigoureuse de véhicules Mercedes-Benz récents</p>
+      </div>
+    </div>
+
+    <!-- Desktop grid -->
+    <div class="hidden md:grid grid-cols-1 lg:grid-cols-3 gap-8">
+      <div class="flex flex-col group reveal">
+        <div class="bg-zinc-50 rounded-3xl p-8 mb-6 border border-zinc-200 aspect-[4/3] flex items-center justify-center relative overflow-hidden">
+          <img src="https://mcslimo.fr/wp-content/uploads/2023/04/eclass.png" alt="Classe E" class="w-full object-contain relative z-10 transition-transform duration-700 group-hover:scale-105">
+        </div>
+        <div class="px-2">
+          <div class="flex justify-between items-center mb-2">
+            <h3 class="font-montserrat font-medium text-2xl tracking-tight text-zinc-900">Mercedes Classe E</h3>
+            <span class="text-sm font-medium text-zinc-500 px-3 py-1 rounded-full bg-zinc-100 uppercase tracking-widest">Business</span>
+          </div>
+          <p class="text-base text-zinc-500 mb-6" data-i18n="fleet_e_desc">La berline d'affaires par excellence. Intérieur en cuir premium, insonorisation optimisée et espace suffisant pour travailler sereinement lors de vos déplacements.</p>
+          <div class="grid grid-cols-2 gap-4 mb-8">
+            <div class="flex items-center gap-2 text-base text-zinc-700"><iconify-icon icon="solar:users-group-rounded-linear" class="text-zinc-400"></iconify-icon><span>1 - 3 Passagers</span></div>
+            <div class="flex items-center gap-2 text-base text-zinc-700"><iconify-icon icon="solar:suitcase-linear" class="text-zinc-400"></iconify-icon><span>2 Bagages</span></div>
+          </div>
+          <button onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'});document.getElementById('vehicle').value='Classe E';" class="w-full py-3.5 rounded-xl border border-zinc-200 text-base font-medium text-zinc-900 hover:bg-zinc-50 transition-colors" data-i18n="btn_book">Réserver</button>
+        </div>
+      </div>
+      <div class="flex flex-col group reveal" style="transition-delay:100ms">
+        <div class="bg-zinc-900 rounded-3xl p-8 mb-6 aspect-[4/3] flex items-center justify-center relative overflow-hidden">
+          <div class="absolute inset-0 bg-gradient-to-tr from-zinc-800 to-zinc-900"></div>
+          <img src="https://mcslimo.fr/wp-content/uploads/2023/04/sclass.png" alt="Classe S" class="w-full object-contain relative z-10 transition-transform duration-700 group-hover:scale-105">
+        </div>
+        <div class="px-2">
+          <div class="flex justify-between items-center mb-2">
+            <h3 class="font-montserrat font-medium text-2xl tracking-tight text-zinc-900">Mercedes Classe S</h3>
+            <span class="text-sm font-medium text-zinc-500 px-3 py-1 rounded-full bg-zinc-100 uppercase tracking-widest">First Class</span>
+          </div>
+          <p class="text-base text-zinc-500 mb-6" data-i18n="fleet_s_desc">Le summum de l'automobile. Profitez de sièges arrière allongés massants, d'un cuir Nappa exclusif et d'une suspension pneumatique pour un voyage suspendu dans le temps.</p>
+          <div class="grid grid-cols-2 gap-4 mb-8">
+            <div class="flex items-center gap-2 text-base text-zinc-700"><iconify-icon icon="solar:users-group-rounded-linear" class="text-zinc-400"></iconify-icon><span>1 - 3 Passagers</span></div>
+            <div class="flex items-center gap-2 text-base text-zinc-700"><iconify-icon icon="solar:suitcase-linear" class="text-zinc-400"></iconify-icon><span>2 Bagages</span></div>
+          </div>
+          <button onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'});document.getElementById('vehicle').value='Classe S';" class="w-full py-3.5 rounded-xl bg-zinc-900 text-white text-base font-medium hover:bg-zinc-800 transition-colors" data-i18n="btn_book">Réserver</button>
+        </div>
+      </div>
+      <div class="flex flex-col group reveal" style="transition-delay:200ms">
+        <div class="bg-zinc-50 rounded-3xl p-8 mb-6 border border-zinc-200 aspect-[4/3] flex items-center justify-center relative overflow-hidden">
+          <img src="https://mcslimo.fr/wp-content/uploads/2023/04/vclass.png" alt="Classe V" class="w-full object-contain relative z-10 transition-transform duration-700 group-hover:scale-105">
+        </div>
+        <div class="px-2">
+          <div class="flex justify-between items-center mb-2">
+            <h3 class="font-montserrat font-medium text-2xl tracking-tight text-zinc-900">Mercedes Classe V</h3>
+            <span class="text-sm font-medium text-zinc-500 px-3 py-1 rounded-full bg-zinc-100 uppercase tracking-widest">Van VIP</span>
+          </div>
+          <p class="text-base text-zinc-500 mb-6" data-i18n="fleet_v_desc">L'espace sans compromis sur le luxe. Configuration salon en vis-à-vis, climatisation multi-zones et vitres surteintées. Idéal pour les délégations ou voyages en famille.</p>
+          <div class="grid grid-cols-2 gap-4 mb-8">
+            <div class="flex items-center gap-2 text-base text-zinc-700"><iconify-icon icon="solar:users-group-rounded-linear" class="text-zinc-400"></iconify-icon><span>1 - 7 Passagers</span></div>
+            <div class="flex items-center gap-2 text-base text-zinc-700"><iconify-icon icon="solar:suitcase-linear" class="text-zinc-400"></iconify-icon><span>7 Bagages</span></div>
+          </div>
+          <button onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'});document.getElementById('vehicle').value='Classe V';" class="w-full py-3.5 rounded-xl border border-zinc-200 text-base font-medium text-zinc-900 hover:bg-zinc-50 transition-colors" data-i18n="btn_book">Réserver</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile carousel -->
+    <div class="md:hidden relative">
+      <div id="fleet-carousel" class="flex overflow-x-auto snap-x snap-mandatory hide-scrollbar gap-6 pb-4">
+        <div class="min-w-full snap-center flex flex-col group">
+          <div class="bg-zinc-50 rounded-3xl p-8 mb-6 border border-zinc-200 aspect-[4/3] flex items-center justify-center"><img src="https://mcslimo.fr/wp-content/uploads/2023/04/eclass.png" alt="Classe E" class="w-full object-contain"></div>
+          <div class="px-2">
+            <div class="flex justify-between items-center mb-2"><h3 class="font-montserrat font-medium text-2xl tracking-tight text-zinc-900">Mercedes Classe E</h3><span class="text-sm font-medium text-zinc-500 px-3 py-1 rounded-full bg-zinc-100 uppercase tracking-widest">Business</span></div>
+            <p class="text-base text-zinc-500 mb-6" data-i18n="fleet_e_desc">La berline d'affaires par excellence. Intérieur en cuir premium, insonorisation optimisée.</p>
+            <div class="grid grid-cols-2 gap-4 mb-8">
+              <div class="flex items-center gap-2 text-base text-zinc-700"><iconify-icon icon="solar:users-group-rounded-linear" class="text-zinc-400"></iconify-icon><span>1-3 Passagers</span></div>
+              <div class="flex items-center gap-2 text-base text-zinc-700"><iconify-icon icon="solar:suitcase-linear" class="text-zinc-400"></iconify-icon><span>2 Bagages</span></div>
+            </div>
+            <button onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'});document.getElementById('vehicle').value='Classe E';" class="w-full py-3.5 rounded-xl border border-zinc-200 text-base font-medium text-zinc-900 hover:bg-zinc-50 transition-colors" data-i18n="btn_book">Réserver</button>
+          </div>
+        </div>
+        <div class="min-w-full snap-center flex flex-col group">
+          <div class="bg-zinc-900 rounded-3xl p-8 mb-6 aspect-[4/3] flex items-center justify-center"><img src="https://mcslimo.fr/wp-content/uploads/2023/04/sclass.png" alt="Classe S" class="w-full object-contain"></div>
+          <div class="px-2">
+            <div class="flex justify-between items-center mb-2"><h3 class="font-montserrat font-medium text-2xl tracking-tight text-zinc-900">Mercedes Classe S</h3><span class="text-sm font-medium text-zinc-500 px-3 py-1 rounded-full bg-zinc-100 uppercase tracking-widest">First Class</span></div>
+            <p class="text-base text-zinc-500 mb-6" data-i18n="fleet_s_desc">Le summum de l'automobile. Sièges massants, cuir Nappa exclusif.</p>
+            <div class="grid grid-cols-2 gap-4 mb-8">
+              <div class="flex items-center gap-2 text-base text-zinc-700"><iconify-icon icon="solar:users-group-rounded-linear" class="text-zinc-400"></iconify-icon><span>1-3 Passagers</span></div>
+              <div class="flex items-center gap-2 text-base text-zinc-700"><iconify-icon icon="solar:suitcase-linear" class="text-zinc-400"></iconify-icon><span>2 Bagages</span></div>
+            </div>
+            <button onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'});document.getElementById('vehicle').value='Classe S';" class="w-full py-3.5 rounded-xl bg-zinc-900 text-white text-base font-medium hover:bg-zinc-800 transition-colors" data-i18n="btn_book">Réserver</button>
+          </div>
+        </div>
+        <div class="min-w-full snap-center flex flex-col group">
+          <div class="bg-zinc-50 rounded-3xl p-8 mb-6 border border-zinc-200 aspect-[4/3] flex items-center justify-center"><img src="https://mcslimo.fr/wp-content/uploads/2023/04/vclass.png" alt="Classe V" class="w-full object-contain"></div>
+          <div class="px-2">
+            <div class="flex justify-between items-center mb-2"><h3 class="font-montserrat font-medium text-2xl tracking-tight text-zinc-900">Mercedes Classe V</h3><span class="text-sm font-medium text-zinc-500 px-3 py-1 rounded-full bg-zinc-100 uppercase tracking-widest">Van VIP</span></div>
+            <p class="text-base text-zinc-500 mb-6" data-i18n="fleet_v_desc">L'espace sans compromis sur le luxe. Configuration salon, climatisation multi-zones.</p>
+            <div class="grid grid-cols-2 gap-4 mb-8">
+              <div class="flex items-center gap-2 text-base text-zinc-700"><iconify-icon icon="solar:users-group-rounded-linear" class="text-zinc-400"></iconify-icon><span>1-7 Passagers</span></div>
+              <div class="flex items-center gap-2 text-base text-zinc-700"><iconify-icon icon="solar:suitcase-linear" class="text-zinc-400"></iconify-icon><span>7 Bagages</span></div>
+            </div>
+            <button onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'});document.getElementById('vehicle').value='Classe V';" class="w-full py-3.5 rounded-xl border border-zinc-200 text-base font-medium text-zinc-900 hover:bg-zinc-50 transition-colors" data-i18n="btn_book">Réserver</button>
+          </div>
+        </div>
+      </div>
+      <div class="flex justify-center gap-2 mt-6" id="fleet-dots">
+        <button class="w-6 h-1.5 rounded-full bg-zinc-900 transition-all fleet-dot"></button>
+        <button class="w-2 h-1.5 rounded-full bg-zinc-300 transition-all fleet-dot"></button>
+        <button class="w-2 h-1.5 rounded-full bg-zinc-300 transition-all fleet-dot"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AVIS -->
+<section class="py-24 bg-zinc-50 border-t border-zinc-200 relative z-20 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="text-center mb-16 reveal">
+      <h2 class="font-montserrat font-medium text-3xl md:text-4xl tracking-tight text-zinc-900 mb-4" data-i18n="reviews_title">Confiance accordée</h2>
+    </div>
+    <div class="flex overflow-x-auto snap-x snap-mandatory hide-scrollbar gap-6 pb-8 -mx-6 px-6 lg:mx-0 lg:px-0">
+      <div class="min-w-[85vw] md:min-w-[400px] snap-center bg-white p-8 rounded-3xl border border-zinc-200 reveal">
+        <div class="flex gap-1 mb-6 text-zinc-900">
+          <iconify-icon icon="solar:star-bold" class="text-xl"></iconify-icon><iconify-icon icon="solar:star-bold" class="text-xl"></iconify-icon><iconify-icon icon="solar:star-bold" class="text-xl"></iconify-icon><iconify-icon icon="solar:star-bold" class="text-xl"></iconify-icon><iconify-icon icon="solar:star-bold" class="text-xl"></iconify-icon>
+        </div>
+        <p class="text-base text-zinc-700 mb-6 italic">"Service irréprochable pour mon transfert vers Charles de Gaulle. Le chauffeur était en avance, la voiture immaculée, et la conduite d'une grande douceur. Je recommande les yeux fermés."</p>
+        <div><h4 class="font-medium text-base text-zinc-900">Marc D.</h4><span class="text-sm text-zinc-500">Voyage d'affaires</span></div>
+      </div>
+      <div class="min-w-[85vw] md:min-w-[400px] snap-center bg-white p-8 rounded-3xl border border-zinc-200 reveal">
+        <div class="flex gap-1 mb-6 text-zinc-900">
+          <iconify-icon icon="solar:star-bold" class="text-xl"></iconify-icon><iconify-icon icon="solar:star-bold" class="text-xl"></iconify-icon><iconify-icon icon="solar:star-bold" class="text-xl"></iconify-icon><iconify-icon icon="solar:star-bold" class="text-xl"></iconify-icon><iconify-icon icon="solar:star-bold" class="text-xl"></iconify-icon>
+        </div>
+        <p class="text-base text-zinc-700 mb-6 italic">"Nous avons réservé la Classe V pour un roadshow sur 3 jours. Notre chauffeur a su s'adapter à nos changements d'horaires continus avec un professionnalisme rare."</p>
+        <div><h4 class="font-medium text-base text-zinc-900">Sophie L.</h4><span class="text-sm text-zinc-500">Directrice d'Agence</span></div>
+      </div>
+      <div class="min-w-[85vw] md:min-w-[400px] snap-center bg-white p-8 rounded-3xl border border-zinc-200 reveal">
+        <div class="flex gap-1 mb-6 text-zinc-900">
+          <iconify-icon icon="solar:star-bold" class="text-xl"></iconify-icon><iconify-icon icon="solar:star-bold" class="text-xl"></iconify-icon><iconify-icon icon="solar:star-bold" class="text-xl"></iconify-icon><iconify-icon icon="solar:star-bold" class="text-xl"></iconify-icon><iconify-icon icon="solar:star-bold" class="text-xl"></iconify-icon>
+        </div>
+        <p class="text-base text-zinc-700 mb-6 italic">"A seamless experience from booking to drop-off. The driver was waiting at arrivals with a sign, handled luggage promptly. The S-Class was extremely comfortable after a long flight."</p>
+        <div><h4 class="font-medium text-base text-zinc-900">James T.</h4><span class="text-sm text-zinc-500">International Client</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-24 md:py-32 bg-white border-t border-zinc-200 relative z-20">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div class="order-2 lg:order-1 reveal">
+        <h2 class="font-montserrat font-medium text-3xl md:text-4xl tracking-tight text-zinc-900 mb-6" data-i18n="about_title">L'art de l'hospitalité mobile</h2>
+        <div class="space-y-6 text-base text-zinc-600">
+          <p data-i18n="about_p1">Fondée sur une vision moderne du service de Grande Remise, Safeness Transport redéfinit les standards du déplacement privé. Nous ne vous transportons pas seulement d'un point A à un point B ; nous vous offrons une parenthèse de calme dans un monde effréné.</p>
+          <p data-i18n="about_p2">Notre équipe de chauffeurs est sélectionnée non seulement pour sa conduite irréprochable, mais surtout pour son sens inné du service, sa discrétion et sa capacité à anticiper vos besoins. Chaque trajet est préparé avec minutie pour garantir une fluidité totale.</p>
+        </div>
+        <div class="mt-10 flex items-center gap-8">
+          <div><span class="block font-montserrat text-3xl font-medium text-zinc-900 mb-1">2018</span><span class="text-sm text-zinc-500 font-medium uppercase tracking-wider" data-i18n="about_stat1">Fondée à Paris</span></div>
+          <div><span class="block font-montserrat text-3xl font-medium text-zinc-900 mb-1">24/7</span><span class="text-sm text-zinc-500 font-medium uppercase tracking-wider" data-i18n="about_stat2">Disponibilité</span></div>
+        </div>
+      </div>
+      <div class="order-1 lg:order-2 reveal">
+        <div class="bg-zinc-100 rounded-3xl aspect-square lg:aspect-[4/5] overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1549645229-3732b2e811c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Chauffeur" class="w-full h-full object-cover saturate-50 contrast-125">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking" class="py-24 md:py-32 bg-zinc-50 border-t border-zinc-200 relative z-20">
+  <div class="max-w-4xl mx-auto px-6 lg:px-8">
+    <div class="bg-white rounded-[2rem] border border-zinc-200 p-8 md:p-12 shadow-sm reveal">
+      <div class="mb-12">
+        <h2 class="font-montserrat font-medium text-3xl md:text-4xl tracking-tight text-zinc-900 mb-4" data-i18n="booking_title">Organiser votre trajet</h2>
+        <p class="text-base text-zinc-500" data-i18n="booking_subtitle">Saisissez les détails de votre course. La finalisation s'effectue via WhatsApp pour une prise en charge instantanée par notre équipe de dispatch.</p>
+      </div>
+      <form id="bookingForm" class="space-y-8">
+        <div class="flex p-1 bg-zinc-100 rounded-xl w-full max-w-sm mx-auto mb-10">
+          <label class="flex-1 cursor-pointer">
+            <input type="radio" name="tripType" value="Aller simple" class="peer sr-only" checked>
+            <span class="block text-center py-3 text-base font-medium text-zinc-500 peer-checked:bg-white peer-checked:text-zinc-900 peer-checked:shadow-sm rounded-lg transition-all" data-i18n="form_oneway">Aller simple</span>
+          </label>
+          <label class="flex-1 cursor-pointer">
+            <input type="radio" name="tripType" value="Mise à disposition" class="peer sr-only">
+            <span class="block text-center py-3 text-base font-medium text-zinc-500 peer-checked:bg-white peer-checked:text-zinc-900 peer-checked:shadow-sm rounded-lg transition-all" data-i18n="form_dispo">Mise à dispo</span>
+          </label>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="space-y-2">
+            <label class="block text-base font-medium text-zinc-900" data-i18n="form_service">Prestation</label>
+            <div class="relative">
+              <select id="serviceType" class="w-full bg-zinc-50 border border-zinc-200 text-zinc-900 text-base rounded-xl px-4 py-4 focus:ring-2 focus:ring-zinc-900 focus:border-zinc-900 transition-all outline-none">
+                <option value="Transfert Aéroport" data-i18n="form_opt_airport">Transfert Aéroport</option>
+                <option value="Gare / Hôtel" data-i18n="form_opt_station">Transfert Gare / Hôtel</option>
+                <option value="Événement VIP" data-i18n="form_opt_vip">Événement VIP</option>
+                <option value="Longue Distance" data-i18n="form_opt_long">Trajet Longue Distance</option>
+              </select>
+              <iconify-icon icon="solar:alt-arrow-down-linear" class="absolute right-4 top-1/2 -translate-y-1/2 text-zinc-500 pointer-events-none text-xl"></iconify-icon>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <label class="block text-base font-medium text-zinc-900" data-i18n="form_vehicle">Véhicule souhaité</label>
+            <div class="relative">
+              <select id="vehicle" class="w-full bg-zinc-50 border border-zinc-200 text-zinc-900 text-base rounded-xl px-4 py-4 focus:ring-2 focus:ring-zinc-900 focus:border-zinc-900 transition-all outline-none">
+                <option value="Classe E">Mercedes Classe E</option>
+                <option value="Classe S">Mercedes Classe S</option>
+                <option value="Classe V">Mercedes Classe V</option>
+              </select>
+              <iconify-icon icon="solar:alt-arrow-down-linear" class="absolute right-4 top-1/2 -translate-y-1/2 text-zinc-500 pointer-events-none text-xl"></iconify-icon>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <label class="block text-base font-medium text-zinc-900" data-i18n="form_date">Date & Heure de départ</label>
+            <input type="datetime-local" id="date" required class="w-full bg-zinc-50 border border-zinc-200 text-zinc-900 text-base rounded-xl px-4 py-4 focus:ring-2 focus:ring-zinc-900 focus:border-zinc-900 transition-all outline-none">
+          </div>
+          <div class="space-y-2">
+            <label class="block text-base font-medium text-zinc-900" data-i18n="form_from">Adresse de départ</label>
+            <input type="text" id="pickup" required placeholder="Ex: Aéroport CDG, Terminal 2" class="w-full bg-zinc-50 border border-zinc-200 text-zinc-900 text-base rounded-xl px-4 py-4 placeholder:text-zinc-400 focus:ring-2 focus:ring-zinc-900 focus:border-zinc-900 transition-all outline-none" data-i18n-ph="form_from_ph">
+          </div>
+          <div class="space-y-2 md:col-start-2">
+            <label class="block text-base font-medium text-zinc-900" id="dropoff_label" data-i18n="form_to">Adresse d'arrivée</label>
+            <input type="text" id="dropoff" required placeholder="Ex: Hôtel Ritz, Paris" class="w-full bg-zinc-50 border border-zinc-200 text-zinc-900 text-base rounded-xl px-4 py-4 placeholder:text-zinc-400 focus:ring-2 focus:ring-zinc-900 focus:border-zinc-900 transition-all outline-none" data-i18n-ph="form_to_ph">
+          </div>
+        </div>
+        <div class="pt-8 border-t border-zinc-200 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="space-y-2">
+            <label class="block text-base font-medium text-zinc-900" data-i18n="form_name">Nom & Prénom</label>
+            <input type="text" id="fullname" required class="w-full bg-zinc-50 border border-zinc-200 text-zinc-900 text-base rounded-xl px-4 py-4 focus:ring-2 focus:ring-zinc-900 focus:border-zinc-900 transition-all outline-none">
+          </div>
+          <div class="space-y-2">
+            <label class="block text-base font-medium text-zinc-900" data-i18n="form_phone">Numéro de téléphone</label>
+            <input type="tel" id="phone" required placeholder="+33 6 00 00 00 00" class="w-full bg-zinc-50 border border-zinc-200 text-zinc-900 text-base rounded-xl px-4 py-4 placeholder:text-zinc-400 focus:ring-2 focus:ring-zinc-900 focus:border-zinc-900 transition-all outline-none">
+          </div>
+        </div>
+        <div class="pt-6">
+          <button type="submit" class="w-full py-5 rounded-xl bg-zinc-900 text-white text-base font-medium hover:bg-zinc-800 transition-colors flex items-center justify-center gap-3 group">
+            <span data-i18n="form_submit">Poursuivre sur WhatsApp</span>
+            <iconify-icon icon="solar:arrow-right-linear" class="text-xl group-hover:translate-x-1 transition-transform"></iconify-icon>
+          </button>
+          <p class="text-sm text-center text-zinc-500 mt-4" data-i18n="form_disclaimer">Vos informations seront pré-remplies dans un message WhatsApp pour un traitement immédiat.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="py-24 bg-white border-t border-zinc-200 relative z-20">
+  <div class="max-w-3xl mx-auto px-6 lg:px-8">
+    <div class="text-center mb-16 reveal">
+      <h2 class="font-montserrat font-medium text-3xl md:text-4xl tracking-tight text-zinc-900 mb-4" data-i18n="faq_title">Questions Fréquentes</h2>
+    </div>
+    <div class="space-y-4 reveal">
+      <div class="border border-zinc-200 rounded-2xl overflow-hidden">
+        <button class="faq-btn w-full px-6 py-5 flex justify-between items-center text-left bg-zinc-50/50 hover:bg-zinc-50 transition-colors">
+          <span class="text-base font-medium text-zinc-900" data-i18n="faq_q1">Comment suivre l'arrivée de mon chauffeur ?</span>
+          <iconify-icon icon="solar:alt-arrow-down-linear" class="text-xl text-zinc-400 transform transition-transform duration-300"></iconify-icon>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-white">
+          <p class="p-6 text-base text-zinc-600" data-i18n="faq_a1">Dès l'attribution de votre course, vous recevez les coordonnées directes de votre chauffeur ainsi que les informations du véhicule. Vous pourrez communiquer directement via WhatsApp.</p>
+        </div>
+      </div>
+      <div class="border border-zinc-200 rounded-2xl overflow-hidden">
+        <button class="faq-btn w-full px-6 py-5 flex justify-between items-center text-left bg-zinc-50/50 hover:bg-zinc-50 transition-colors">
+          <span class="text-base font-medium text-zinc-900" data-i18n="faq_q2">Et si mon vol a du retard ?</span>
+          <iconify-icon icon="solar:alt-arrow-down-linear" class="text-xl text-zinc-400 transform transition-transform duration-300"></iconify-icon>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-white">
+          <p class="p-6 text-base text-zinc-600" data-i18n="faq_a2">Nous suivons les vols en temps réel grâce à votre numéro de vol communiqué lors de la réservation. Le chauffeur ajustera son heure d'arrivée sans frais supplémentaires en cas de retard.</p>
+        </div>
+      </div>
+      <div class="border border-zinc-200 rounded-2xl overflow-hidden">
+        <button class="faq-btn w-full px-6 py-5 flex justify-between items-center text-left bg-zinc-50/50 hover:bg-zinc-50 transition-colors">
+          <span class="text-base font-medium text-zinc-900" data-i18n="faq_q3">Vos chauffeurs parlent-ils anglais ?</span>
+          <iconify-icon icon="solar:alt-arrow-down-linear" class="text-xl text-zinc-400 transform transition-transform duration-300"></iconify-icon>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-white">
+          <p class="p-6 text-base text-zinc-600" data-i18n="faq_a3">Absolument. La maîtrise de l'anglais et du français est une exigence stricte pour rejoindre notre équipe, afin de garantir un service fluide à notre clientèle internationale.</p>
+        </div>
+      </div>
+      <div class="border border-zinc-200 rounded-2xl overflow-hidden">
+        <button class="faq-btn w-full px-6 py-5 flex justify-between items-center text-left bg-zinc-50/50 hover:bg-zinc-50 transition-colors">
+          <span class="text-base font-medium text-zinc-900" data-i18n="faq_q4">Quelles sont les conditions d'annulation ?</span>
+          <iconify-icon icon="solar:alt-arrow-down-linear" class="text-xl text-zinc-400 transform transition-transform duration-300"></iconify-icon>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-white">
+          <p class="p-6 text-base text-zinc-600" data-i18n="faq_a4">Vous pouvez annuler sans frais jusqu'à 24h avant l'heure prévue. Les conditions détaillées vous sont systématiquement communiquées lors de la confirmation de votre devis.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-zinc-900 border-t border-zinc-800 pt-20 pb-10 relative z-20">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+      <div class="lg:col-span-1">
+        <span class="font-montserrat font-medium tracking-tighter text-2xl text-white uppercase block mb-6">Safeness</span>
+        <p class="text-base text-zinc-400 font-light" data-i18n="footer_desc">La référence en matière de Grande Remise. Discrétion, exigence et ponctualité pour vos déplacements en Europe.</p>
+      </div>
+      <div>
+        <h4 class="font-medium text-base text-white mb-6" data-i18n="footer_services">Services</h4>
+        <ul class="space-y-4">
+          <li><a href="#services" class="text-base text-zinc-400 hover:text-white transition-colors" data-i18n="footer_s1">Transferts Aéroports</a></li>
+          <li><a href="#services" class="text-base text-zinc-400 hover:text-white transition-colors" data-i18n="footer_s2">Mise à disposition</a></li>
+          <li><a href="#services" class="text-base text-zinc-400 hover:text-white transition-colors" data-i18n="footer_s3">Longue Distance</a></li>
+          <li><a href="#fleet" class="text-base text-zinc-400 hover:text-white transition-colors" data-i18n="footer_s4">Notre Flotte</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-medium text-base text-white mb-6" data-i18n="footer_company">Société</h4>
+        <ul class="space-y-4">
+          <li><a href="#about" class="text-base text-zinc-400 hover:text-white transition-colors" data-i18n="footer_c1">À Propos</a></li>
+          <li><a href="#faq" class="text-base text-zinc-400 hover:text-white transition-colors" data-i18n="footer_c2">FAQ</a></li>
+          <li><a href="#" class="text-base text-zinc-400 hover:text-white transition-colors" data-i18n="footer_c3">Mentions Légales</a></li>
+          <li><a href="#" class="text-base text-zinc-400 hover:text-white transition-colors" data-i18n="footer_c4">Confidentialité</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-medium text-base text-white mb-6" data-i18n="footer_contact">Contact</h4>
+        <ul class="space-y-4">
+          <li><a href="tel:+33782274920" class="flex items-center gap-3 text-base text-zinc-400 hover:text-white transition-colors"><iconify-icon icon="solar:phone-linear" class="text-xl"></iconify-icon>+33 7 82 27 49 20</a></li>
+          <li><a href="mailto:safeness.transport@yahoo.com" class="flex items-center gap-3 text-base text-zinc-400 hover:text-white transition-colors"><iconify-icon icon="solar:letter-linear" class="text-xl"></iconify-icon>safeness.transport@yahoo.com</a></li>
+          <li><div class="flex items-center gap-3 text-base text-zinc-400"><iconify-icon icon="solar:map-point-linear" class="text-xl"></iconify-icon>Paris, France</div></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-zinc-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-sm text-zinc-500" data-i18n="footer_copyright">© 2026 Safeness Transport. Tous droits réservés.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+  // Navbar scroll
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('shadow-sm', window.scrollY > 50);
+  });
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const targetId = this.getAttribute('href');
+      if (targetId === '#') return;
+      const target = document.querySelector(targetId);
+      if (target) {
+        e.preventDefault();
+        window.scrollTo({ top: target.offsetTop - 80, behavior: 'smooth' });
+        setMobileMenu(false);
+      }
+    });
+  });
+
+  // Mobile menu
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const l1 = document.getElementById('h-line1');
+  const l2 = document.getElementById('h-line2');
+  const l3 = document.getElementById('h-line3');
+  let isMenuOpen = false;
+  function setMobileMenu(open) {
+    isMenuOpen = open;
+    if (open) {
+      l1.style.transform = 'translateY(6px) rotate(45deg)';
+      l2.style.opacity = '0';
+      l3.style.transform = 'translateY(-6px) rotate(-45deg)';
+      mobileMenu.classList.add('open');
+    } else {
+      l1.style.transform = '';
+      l2.style.opacity = '';
+      l3.style.transform = '';
+      mobileMenu.classList.remove('open');
+    }
+  }
+  hamburger.addEventListener('click', () => setMobileMenu(!isMenuOpen));
+
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('active'); observer.unobserve(entry.target); }
+    });
+  }, { threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // FAQ
+  document.querySelectorAll('.faq-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const content = btn.nextElementSibling;
+      const icon = btn.querySelector('iconify-icon');
+      const isOpen = content.style.maxHeight;
+      document.querySelectorAll('.faq-content').forEach(c => c.style.maxHeight = null);
+      document.querySelectorAll('.faq-btn iconify-icon').forEach(i => i.style.transform = 'rotate(0deg)');
+      if (!isOpen) { content.style.maxHeight = content.scrollHeight + 'px'; icon.style.transform = 'rotate(180deg)'; }
+    });
+  });
+
+  // Fleet carousel mobile
+  const carousel = document.getElementById('fleet-carousel');
+  const dots = document.querySelectorAll('.fleet-dot');
+  if (carousel && dots.length) {
+    let idx = 0;
+    let autoInterval;
+    const updateDots = () => {
+      dots.forEach((d, i) => {
+        d.classList.toggle('bg-zinc-900', i === idx);
+        d.classList.toggle('w-6', i === idx);
+        d.classList.toggle('bg-zinc-300', i !== idx);
+        d.classList.toggle('w-2', i !== idx);
+      });
+    };
+    const startAuto = () => {
+      autoInterval = setInterval(() => {
+        idx = (idx + 1) % 3;
+        carousel.scrollTo({ left: carousel.clientWidth * idx, behavior: 'smooth' });
+        updateDots();
+      }, 3000);
+    };
+    carousel.addEventListener('scroll', () => {
+      idx = Math.round(carousel.scrollLeft / carousel.clientWidth);
+      updateDots();
+    });
+    carousel.addEventListener('touchstart', () => clearInterval(autoInterval), {passive:true});
+    carousel.addEventListener('touchend', startAuto, {passive:true});
+    startAuto();
+  }
+
+  // Form
+  const radioMiseADispo = document.querySelector('input[value="Mise à disposition"]');
+  const radioAllerSimple = document.querySelector('input[value="Aller simple"]');
+  const dropoffLabel = document.getElementById('dropoff_label');
+  const dropoffInput = document.getElementById('dropoff');
+  function updateFormFields() {
+    if (radioMiseADispo.checked) {
+      dropoffLabel.innerText = 'Durée souhaitée (heures)';
+      dropoffInput.placeholder = 'Ex: 4 heures';
+    } else {
+      dropoffLabel.innerText = "Adresse d'arrivée";
+      dropoffInput.placeholder = 'Ex: Hôtel Ritz, Paris';
+    }
+  }
+  radioMiseADispo.addEventListener('change', updateFormFields);
+  radioAllerSimple.addEventListener('change', updateFormFields);
+
+  // WhatsApp
+  document.getElementById('bookingForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const type = document.querySelector('input[name="tripType"]:checked').value;
+    const service = document.getElementById('serviceType').value;
+    const vehicle = document.getElementById('vehicle').value;
+    const date = document.getElementById('date').value.replace('T', ' à ');
+    const pickup = document.getElementById('pickup').value;
+    const dropoff = document.getElementById('dropoff').value;
+    const name = document.getElementById('fullname').value;
+    const phone = document.getElementById('phone').value;
+    let destInfo = type === 'Mise à disposition' ? `*Durée :* ${dropoff}` : `*Arrivée :* ${dropoff}`;
+    const msg = `*Safeness - Réservation*%0A%0A*Client :* ${name}%0A*Tél :* ${phone}%0A%0A*Type :* ${type}%0A*Prestation :* ${service}%0A*Véhicule :* ${vehicle}%0A%0A*Date :* ${date}%0A*Départ :* ${pickup}%0A${destInfo}`;
+    window.open(`https://wa.me/33782274920?text=${msg}`, '_blank');
+  });
+
+  // i18n
+  const dict = {
+    fr: {
+      nav_services:"Services", nav_fleet:"Flotte", nav_about:"À Propos", nav_booking:"Réservation",
+      hero_badge:"Transport privé d'exception",
+      hero_subtitle:"L'art de se déplacer avec élégance. Chauffeurs privés de prestige pour vos trajets à Paris et à travers l'Europe.",
+      hero_cta_book:"Réserver un trajet", hero_cta_services:"Découvrir nos services",
+      services_title:"Prestations sur-mesure", services_subtitle:"Des solutions de mobilité conçues pour répondre à vos exigences de ponctualité, de confort et de discrétion.",
+      service_1_title:"Transferts Privatifs", service_1_desc:"Liaisons fluides vers les aéroports et gares. Accueil personnalisé, suivi de votre vol en temps réel et prise en charge intégrale de vos bagages.",
+      service_1_inc_1:"Aéroports CDG, Orly, Le Bourget", service_1_inc_2:"Accueil avec pancarte nominative",
+      service_2_title:"Mise à Disposition", service_2_desc:"Un chauffeur dédié pour vos roadshows, événements d'entreprise, fashion weeks ou journées shopping. Flexibilité et confidentialité absolues.",
+      service_2_inc_1:"Service modulable à l'heure", service_2_inc_2:"Chauffeurs formés protocole VIP",
+      service_3_title:"Longue Distance", service_3_desc:"L'alternative première classe à l'avion ou au train. Voyagez entre les grandes villes européennes dans un confort absolu, de porte à porte.",
+      service_3_inc_1:"Genève, Londres, Bruxelles, Milan...", service_3_inc_2:"Tarif fixe garanti à la réservation",
+      qual_1_title:"Sécurité & Fiabilité", qual_1_desc:"Des professionnels certifiés, des véhicules rigoureusement entretenus. Votre tranquillité d'esprit est notre priorité.",
+      qual_2_title:"Ponctualité Absolue", qual_2_desc:"Anticipation du trafic et suivi de vos itinéraires. Nous vous garantissons une arrivée toujours à l'heure.",
+      qual_3_title:"Standards d'Excellence", qual_3_desc:"Bouteilles d'eau, Wi-Fi, presse du jour et discrétion garantie. Chaque détail est pensé pour votre confort.",
+      fleet_title:"Notre Flotte", fleet_subtitle:"Une sélection rigoureuse de véhicules Mercedes-Benz récents, combinant innovations technologiques et confort acoustique de premier plan.",
+      fleet_e_desc:"La berline d'affaires par excellence. Intérieur en cuir premium, insonorisation optimisée et espace suffisant pour travailler sereinement lors de vos déplacements.",
+      fleet_s_desc:"Le summum de l'automobile. Profitez de sièges arrière allongés massants, d'un cuir Nappa exclusif et d'une suspension pneumatique pour un voyage suspendu dans le temps.",
+      fleet_v_desc:"L'espace sans compromis sur le luxe. Configuration salon en vis-à-vis, climatisation multi-zones et vitres surteintées. Idéal pour les délégations ou voyages en famille.",
+      btn_book:"Réserver", reviews_title:"Confiance accordée",
+      about_title:"L'art de l'hospitalité mobile",
+      about_p1:"Fondée sur une vision moderne du service de Grande Remise, Safeness Transport redéfinit les standards du déplacement privé. Nous ne vous transportons pas seulement d'un point A à un point B ; nous vous offrons une parenthèse de calme dans un monde effréné.",
+      about_p2:"Notre équipe de chauffeurs est sélectionnée non seulement pour sa conduite irréprochable, mais surtout pour son sens inné du service, sa discrétion et sa capacité à anticiper vos besoins. Chaque trajet est préparé avec minutie pour garantir une fluidité totale.",
+      about_stat1:"Fondée à Paris", about_stat2:"Disponibilité",
+      booking_title:"Organiser votre trajet", booking_subtitle:"Saisissez les détails de votre course. La finalisation s'effectue via WhatsApp pour une prise en charge instantanée par notre équipe de dispatch.",
+      form_oneway:"Aller simple", form_dispo:"Mise à dispo", form_service:"Prestation",
+      form_opt_airport:"Transfert Aéroport", form_opt_station:"Transfert Gare / Hôtel", form_opt_vip:"Événement VIP", form_opt_long:"Trajet Longue Distance",
+      form_vehicle:"Véhicule souhaité", form_date:"Date & Heure de départ",
+      form_from:"Adresse de départ", form_from_ph:"Ex: Aéroport CDG, Terminal 2",
+      form_to:"Adresse d'arrivée", form_to_ph:"Ex: Hôtel Ritz, Paris",
+      form_name:"Nom & Prénom", form_phone:"Numéro de téléphone",
+      form_submit:"Poursuivre sur WhatsApp", form_disclaimer:"Vos informations seront pré-remplies dans un message WhatsApp pour un traitement immédiat.",
+      faq_title:"Questions Fréquentes",
+      faq_q1:"Comment suivre l'arrivée de mon chauffeur ?", faq_a1:"Dès l'attribution de votre course, vous recevez les coordonnées directes de votre chauffeur ainsi que les informations du véhicule. Vous pourrez communiquer directement via WhatsApp.",
+      faq_q2:"Et si mon vol a du retard ?", faq_a2:"Nous suivons les vols en temps réel grâce à votre numéro de vol communiqué lors de la réservation. Le chauffeur ajustera son heure d'arrivée sans frais supplémentaires en cas de retard.",
+      faq_q3:"Vos chauffeurs parlent-ils anglais ?", faq_a3:"Absolument. La maîtrise de l'anglais et du français est une exigence stricte pour rejoindre notre équipe, afin de garantir un service fluide à notre clientèle internationale.",
+      faq_q4:"Quelles sont les conditions d'annulation ?", faq_a4:"Vous pouvez annuler sans frais jusqu'à 24h avant l'heure prévue. Les conditions détaillées vous sont systématiquement communiquées lors de la confirmation de votre devis.",
+      footer_desc:"La référence en matière de Grande Remise. Discrétion, exigence et ponctualité pour vos déplacements en Europe.",
+      footer_services:"Services", footer_s1:"Transferts Aéroports", footer_s2:"Mise à disposition", footer_s3:"Longue Distance", footer_s4:"Notre Flotte",
+      footer_company:"Société", footer_c1:"À Propos", footer_c2:"FAQ", footer_c3:"Mentions Légales", footer_c4:"Confidentialité",
+      footer_contact:"Contact", footer_copyright:"© 2026 Safeness Transport. Tous droits réservés."
+    },
+    en: {
+      nav_services:"Services", nav_fleet:"Fleet", nav_about:"About", nav_booking:"Booking",
+      hero_badge:"Exceptional Private Transport",
+      hero_subtitle:"The art of moving with elegance. Prestige private chauffeurs for your journeys in Paris and across Europe.",
+      hero_cta_book:"Book a ride", hero_cta_services:"Discover our services",
+      services_title:"Tailor-made Services", services_subtitle:"Mobility solutions designed to meet your demands for punctuality, comfort, and discretion.",
+      service_1_title:"Private Transfers", service_1_desc:"Seamless connections to airports and stations. Personalized welcome, real-time flight tracking, and full luggage assistance.",
+      service_1_inc_1:"CDG, Orly, Le Bourget airports", service_1_inc_2:"Meet and greet with nameboard",
+      service_2_title:"At Disposal", service_2_desc:"A dedicated chauffeur for your roadshows, corporate events, fashion weeks, or shopping days. Absolute flexibility and confidentiality.",
+      service_2_inc_1:"Flexible hourly service", service_2_inc_2:"VIP protocol trained chauffeurs",
+      service_3_title:"Long Distance", service_3_desc:"The first-class alternative to flying or trains. Travel between major European cities in absolute comfort, door to door.",
+      service_3_inc_1:"Geneva, London, Brussels, Milan...", service_3_inc_2:"Fixed rate guaranteed upon booking",
+      qual_1_title:"Safety & Reliability", qual_1_desc:"Certified professionals, rigorously maintained vehicles. Your peace of mind is our priority.",
+      qual_2_title:"Absolute Punctuality", qual_2_desc:"Traffic anticipation and route tracking. We guarantee you will always arrive on time.",
+      qual_3_title:"Standards of Excellence", qual_3_desc:"Bottled water, Wi-Fi, daily press, and guaranteed discretion. Every detail is designed for your comfort.",
+      fleet_title:"Our Fleet", fleet_subtitle:"A rigorous selection of recent Mercedes-Benz vehicles, combining technological innovations and top-tier acoustic comfort.",
+      fleet_e_desc:"The quintessential business sedan. Premium leather interior, optimized soundproofing, and enough space to work peacefully during your travels.",
+      fleet_s_desc:"The pinnacle of automotive. Enjoy massaging reclining rear seats, exclusive Nappa leather, and air suspension for a journey suspended in time.",
+      fleet_v_desc:"Space without compromising on luxury. Face-to-face lounge configuration, multi-zone climate control, and tinted windows. Ideal for delegations or family trips.",
+      btn_book:"Book", reviews_title:"Trusted by",
+      about_title:"The Art of Mobile Hospitality",
+      about_p1:"Founded on a modern vision of luxury chauffeur service, Safeness Transport redefines the standards of private travel. We don't just transport you from point A to B; we offer a moment of calm in a fast-paced world.",
+      about_p2:"Our team of chauffeurs is selected not only for their flawless driving but above all for their innate sense of service, discretion, and ability to anticipate your needs. Every journey is meticulously prepared to guarantee total fluidity.",
+      about_stat1:"Founded in Paris", about_stat2:"Availability",
+      booking_title:"Arrange Your Journey", booking_subtitle:"Enter your ride details. Finalization is done via WhatsApp for instant processing by our dispatch team.",
+      form_oneway:"One Way", form_dispo:"At Disposal", form_service:"Service",
+      form_opt_airport:"Airport Transfer", form_opt_station:"Station / Hotel Transfer", form_opt_vip:"VIP Event", form_opt_long:"Long Distance Transfer",
+      form_vehicle:"Desired Vehicle", form_date:"Departure Date & Time",
+      form_from:"Pickup Address", form_from_ph:"Ex: CDG Airport, Terminal 2",
+      form_to:"Drop-off Address", form_to_ph:"Ex: Ritz Hotel, Paris",
+      form_name:"Full Name", form_phone:"Phone Number",
+      form_submit:"Continue on WhatsApp", form_disclaimer:"Your details will be pre-filled in a WhatsApp message for immediate processing.",
+      faq_title:"Frequently Asked Questions",
+      faq_q1:"How can I track my chauffeur's arrival?", faq_a1:"As soon as your ride is assigned, you receive your chauffeur's direct contact details along with the vehicle information. You can communicate directly via WhatsApp.",
+      faq_q2:"What if my flight is delayed?", faq_a2:"We track flights in real-time using the flight number provided during booking. The chauffeur will adjust their arrival time at no extra cost in case of delay.",
+      faq_q3:"Do your chauffeurs speak English?", faq_a3:"Absolutely. Proficiency in English and French is a strict requirement to join our team, ensuring smooth service for our international clientele.",
+      faq_q4:"What is the cancellation policy?", faq_a4:"You can cancel free of charge up to 24 hours before the scheduled time. Detailed conditions are systematically communicated to you upon confirmation of your quote.",
+      footer_desc:"The benchmark in luxury chauffeur services. Discretion, high standards, and punctuality for your travels in Europe.",
+      footer_services:"Services", footer_s1:"Airport Transfers", footer_s2:"At Disposal", footer_s3:"Long Distance", footer_s4:"Our Fleet",
+      footer_company:"Company", footer_c1:"About", footer_c2:"FAQ", footer_c3:"Legal Notice", footer_c4:"Privacy Policy",
+      footer_contact:"Contact", footer_copyright:"© 2026 Safeness Transport. All rights reserved."
+    }
+  };
+
+  let lang = 'fr';
+  const toggleBtns = [document.getElementById('lang-toggle'), document.getElementById('lang-toggle-mobile')];
+  toggleBtns.forEach(btn => {
+    if(btn) btn.addEventListener('click', () => {
+      lang = lang === 'fr' ? 'en' : 'fr';
+      document.getElementById('current-lang').innerText = lang.toUpperCase();
+      document.getElementById('current-lang-mobile').innerText = lang.toUpperCase();
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[lang][key]) el.innerText = dict[lang][key];
+      });
+      document.querySelectorAll('[data-i18n-ph]').forEach(el => {
+        const key = el.getAttribute('data-i18n-ph');
+        if (dict[lang][key]) el.setAttribute('placeholder', dict[lang][key]);
+      });
+      updateFormFields();
+    });
+  });
+});
+</script>
+</body></html>
